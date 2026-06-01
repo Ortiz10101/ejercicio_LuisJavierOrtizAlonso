@@ -39,7 +39,7 @@ La paginación y el filtrado se resuelven del lado del servidor para optimizar e
 **Backend**
 - Java 17
 - Spring Boot 3.5 (Web, Data JPA, Security, Validation)
-- JWT (jjwt 0.12.x)
+- JWT (jjwt 0.13.x)
 - Apache POI (generación de Excel)
 - springdoc-openapi (Swagger UI)
 - Maven
